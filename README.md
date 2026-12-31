@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0867-transpose-matrix) |
+| [1572-matrix-diagonal-sum](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/1672-richest-customer-wealth) |
 ## Prefix Sum
 |  |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0867-transpose-matrix) |
+| [1572-matrix-diagonal-sum](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/1672-richest-customer-wealth) |
 ## Math
 |  |
