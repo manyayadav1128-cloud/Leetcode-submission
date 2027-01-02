@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0066-plus-one) |
+| [0074-search-a-2d-matrix](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0074-search-a-2d-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0169-majority-element) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0054-spiral-matrix) |
+| [0074-search-a-2d-matrix](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0074-search-a-2d-matrix) |
 | [0867-transpose-matrix](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/1672-richest-customer-wealth) |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/manyayadav1128-cloud/Leetcode-submission/tree/master/0209-minimum-size-subarray-sum) |
 ## Sliding Window
 |  |
